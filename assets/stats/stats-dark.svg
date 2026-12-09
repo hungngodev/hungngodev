@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">HUNG NGO&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 7, Total Commits  (2026) : 1238, Total PRs: 233, Total PRs Merged: 192, Merged PRs Percentage: 82.40, Total PRs Reviewed: 7, Total Issues: 1106, Total Discussions Started: 1, Total Discussions Answered: 0, Contributed to (last year): 1</desc>
+        <desc id="descId">Total Stars Earned: 7, Total Commits  (2026) : 1246, Total PRs: 235, Total PRs Merged: 194, Merged PRs Percentage: 82.55, Total PRs Reviewed: 8, Total Issues: 1136, Total Discussions Started: 1, Total Discussions Answered: 0, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 94.1373022234402;
+        stroke-dashoffset: 93.49745078997213;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >233</text>
+      >235</text>
     </g>
   </g><g transform="translate(0, 66)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >192</text>
+      >194</text>
     </g>
   </g><g transform="translate(0, 88)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >82.40 %</text>
+      >82.55 %</text>
     </g>
   </g><g transform="translate(0, 110)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
@@ -244,7 +244,7 @@
         x="224.01"
         y="12.5"
         data-testid="reviews"
-      >7</text>
+      >8</text>
     </g>
   </g><g transform="translate(0, 132)">
     <g class="stagger" style="animation-delay: 1350ms" transform="translate(25, 0)">
