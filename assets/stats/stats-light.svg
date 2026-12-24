@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">HUNG NGO&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 7, Total Commits  (2026) : 1878, Total PRs: 772, Total PRs Merged: 698, Merged PRs Percentage: 90.41, Total PRs Reviewed: 62, Total Issues: 1268, Total Discussions Started: 1, Total Discussions Answered: 0, Contributed to (last year): 1</desc>
+        <desc id="descId">Total Stars Earned: 7, Total Commits  (2026) : 1960, Total PRs: 837, Total PRs Merged: 780, Merged PRs Percentage: 93.19, Total PRs Reviewed: 62, Total Issues: 1268, Total Discussions Started: 1, Total Discussions Answered: 0, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 88.6784093204039;
+        stroke-dashoffset: 88.63090219386896;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >1.9k</text>
+      >2k</text>
     </g>
   </g><g transform="translate(0, 44)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >772</text>
+      >837</text>
     </g>
   </g><g transform="translate(0, 66)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >698</text>
+      >780</text>
     </g>
   </g><g transform="translate(0, 88)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >90.41 %</text>
+      >93.19 %</text>
     </g>
   </g><g transform="translate(0, 110)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
