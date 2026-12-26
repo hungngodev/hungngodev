@@ -134,7 +134,7 @@
       
     <svg width="325" x="0" y="25">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="325" height="8"></rect>
-      <svg data-testid="lang-progress" width="69.81720553642333%">
+      <svg data-testid="lang-progress" width="69.82286029130354%">
         <rect
             height="8"
             fill="#3572A5"
@@ -153,7 +153,7 @@
       
     <svg width="325" x="0" y="25">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="325" height="8"></rect>
-      <svg data-testid="lang-progress" width="10.968188261195706%">
+      <svg data-testid="lang-progress" width="10.965967253517531%">
         <rect
             height="8"
             fill="#3178c6"
@@ -168,11 +168,11 @@
   </g><g transform="translate(0, 80)">
     <g class="stagger" style="animation-delay: 750ms">
       <text data-testid="lang-name" x="2" y="15" class="lang-name">C++</text>
-      <text x="335" y="34" class="lang-name">10.97%</text>
+      <text x="335" y="34" class="lang-name">10.96%</text>
       
     <svg width="325" x="0" y="25">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="325" height="8"></rect>
-      <svg data-testid="lang-progress" width="10.966393450038538%">
+      <svg data-testid="lang-progress" width="10.964629927983804%">
         <rect
             height="8"
             fill="#f34b7d"
@@ -191,7 +191,7 @@
       
     <svg width="325" x="0" y="25">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="325" height="8"></rect>
-      <svg data-testid="lang-progress" width="6.128545639713013%">
+      <svg data-testid="lang-progress" width="6.12730463740728%">
         <rect
             height="8"
             fill="#f1e05a"
@@ -210,7 +210,7 @@
       
     <svg width="325" x="0" y="25">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="325" height="8"></rect>
-      <svg data-testid="lang-progress" width="2.11966711262941%">
+      <svg data-testid="lang-progress" width="2.1192378897878417%">
         <rect
             height="8"
             fill="#b07219"
