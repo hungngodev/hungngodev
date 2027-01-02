@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">HUNG NGO&#39;s GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 7, Total Commits  (2027) : 0, Total PRs: 1266, Total PRs Merged: 1036, Merged PRs Percentage: 81.83, Total PRs Reviewed: 64, Total Issues: 1269, Total Discussions Started: 1, Total Discussions Answered: 0, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 7, Total Commits  (2027) : 0, Total PRs: 1274, Total PRs Merged: 1036, Merged PRs Percentage: 81.32, Total PRs Reviewed: 64, Total Issues: 1269, Total Discussions Started: 1, Total Discussions Answered: 0, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 129.33808502111924;
+        stroke-dashoffset: 129.3380848636536;
       }
     }
   
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >81.83 %</text>
+      >81.32 %</text>
     </g>
   </g><g transform="translate(0, 110)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
